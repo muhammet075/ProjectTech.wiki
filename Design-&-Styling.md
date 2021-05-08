@@ -1,5 +1,7 @@
 ## Kleurgebruik
 
+Bij de app Game Buddy gebruik ik als achtergrond een donkergrijze kleur. Ik gebruik donkergeel en wit als accentkleuren. Hieronder staan de kleuren in mijn CSS, in de Root.
+
 `:root{
     --wit: #ffff;
     --zwart: #000;
@@ -8,7 +10,6 @@
     --geel: #fdae37;
 }
 `
-
 
 
 ## Style
