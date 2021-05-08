@@ -12,3 +12,16 @@
 * [Coding Standards](https://github.com/muhammet075/ProjectTech/wiki/Coding-Standards)
 * [Linters](https://github.com/muhammet075/ProjectTech/wiki/Linters)
 * [Deployment](https://github.com/muhammet075/ProjectTech/wiki/Deployment)
+
+## Server-side
+* [Templating engine](https://github.com/muhammet075/ProjectTech/wiki/Templating-engine)
+* [Database structure](https://github.com/muhammet075/ProjectTech/wiki/Database-structure)
+
+## Client-side
+* [JavaScript concepts](https://github.com/muhammet075/ProjectTech/wiki/JavaScript-concepts)
+* [Component](https://github.com/muhammet075/ProjectTech/wiki/Component)
+
+## Meta
+* [Feedback](https://github.com/muhammet075/ProjectTech/wiki/Feedback)
+* [Progress](https://github.com/muhammet075/ProjectTech/wiki/Progress)
+* [Resources](https://github.com/muhammet075/ProjectTech/wiki/Resources)
