@@ -1,7 +1,8 @@
 # Job Stories
 
-* Als ik met iemand ben gematcht op de app, wil ik zien hoe de gebruiker heet en hoe oud hij/zij is. Hierdoor weet ik met wie ik gematcht ben en weet ik wat voor persoon het is. 
+* Als ik met iemand ben wil gamen, wil ik zien welke games de gebruiker speelt zodat ik weet wat onze overeenkomsten zijn.
 
-* Als ik me ga registreren voor de app wil ik mijn naam en leeftijd doorgeven zodat andere mensen weten wie ik ben als ik met hun gematcht ben.
+* Als ik me ga aanmelden voor de app wil ik mijn naam en contactgegevens doorgeven zodat andere mensen weten wie ik ben en wat ik speel, zodat zij met mij contact op kunnen nemen.
 
-* Als ik me heb geregistreerd wil ik een profiel foto uploaden, zodat mensen dan weten hoe ik eruit zie.
+* Als ik mensen wil zoeken wil ik kunnen filteren op de games, zodat ik mensen kan vinden die het zelfde spel als ik spelen.
+
