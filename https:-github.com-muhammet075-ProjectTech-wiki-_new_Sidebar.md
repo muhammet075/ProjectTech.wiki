@@ -6,3 +6,9 @@
 * [Design & Styling](https://github.com/muhammet075/ProjectTech/wiki/Design-&-Styling)
 
 ## Configuration
+* [Version Control](https://github.com/muhammet075/ProjectTech/wiki/Version-Control)
+* [Text Editor](https://github.com/muhammet075/ProjectTech/wiki/Text-Editor)
+* [Command Line](https://github.com/muhammet075/ProjectTech/wiki/Command-Line)
+* [Coding Standards](https://github.com/muhammet075/ProjectTech/wiki/Coding-Standards)
+* [Linters](https://github.com/muhammet075/ProjectTech/wiki/Linters)
+* [Deployment](https://github.com/muhammet075/ProjectTech/wiki/Deployment)
