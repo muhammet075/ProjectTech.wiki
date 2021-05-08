@@ -1,7 +1,7 @@
 ## Wireframes
 
-![Wireframe 1](https://ibb.co/L5H2Hsw)
+![Wireframe 1](https://i.ibb.co/BNFSFYD/scherm1.png)
 
-![Wireframe 2](https://ibb.co/8mwRFxJ)
+![Wireframe 2](https://i.ibb.co/S6g1qm2/scherm2.png)
 
-![Wireframe 3](https://ibb.co/m9tWsFC)
+![Wireframe 3](https://i.ibb.co/5rvHDxW/scherm3.png)
