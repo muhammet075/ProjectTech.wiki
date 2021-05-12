@@ -2,7 +2,8 @@
 * [Ideas & Concept](https://github.com/muhammet075/ProjectTech/wiki/Concept)
 * [Job Stories](https://github.com/muhammet075/ProjectTech/wiki/Job-Stories)
 * [Requirements](https://github.com/muhammet075/ProjectTech/wiki/Requirements)
-* [Interface](https://github.com/muhammet075/ProjectTech/wiki/Interface)
+* [Interface - LoFi Prototype](https://github.com/muhammet075/ProjectTech/wiki/Interface---Lo-Fi-Prototype)
+* [Interface - HiFi Prototype](https://github.com/muhammet075/ProjectTech/wiki/Interface---Hi-Fi-Prototype)
 * [Design & Styling](https://github.com/muhammet075/ProjectTech/wiki/Design-&-Styling)
 * [Wireflow](https://github.com/muhammet075/ProjectTech/wiki/Wireflow) 
 
