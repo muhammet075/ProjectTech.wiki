@@ -1,4 +1,4 @@
-#Database structure
+# Database structure
 
 Voor de app heb ik MongoDB als database gebruikt. Via MongoDB Atlas kan ik de records in de database zien. Vanaf MongoDB Atlas beheer ik de database. 
 
