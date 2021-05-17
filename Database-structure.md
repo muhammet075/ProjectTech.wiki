@@ -20,7 +20,7 @@ Opgeslagen records:
 * Game 4
 * Profielfoto bestandsnaam
 
-<img src="https://i.ibb.co/2nXpL7p/Schermafbeelding-2021-05-18-om-00-42-55.png" alt="drawing" style="width:100px;"/>
+<img src="https://i.ibb.co/2nXpL7p/Schermafbeelding-2021-05-18-om-00-42-55.png" alt="drawing" width="100px"/>
 
 
 Hieronder staat een schema voor de registratie formulier
