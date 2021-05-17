@@ -22,4 +22,3 @@ Opgeslagen records:
 
 Hieronder staat een schema voor de registratie formulier
 ![Code screenshot](https://i.ibb.co/2nXpL7p/Schermafbeelding-2021-05-18-om-00-42-55.png)
-<img src="https://i.ibb.co/2nXpL7p/Schermafbeelding-2021-05-18-om-00-42-55.png" alt='Code screenshot" width="200px"/>
