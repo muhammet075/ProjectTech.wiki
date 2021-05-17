@@ -20,6 +20,6 @@ Opgeslagen records:
 * Game 4
 * Profielfoto bestandsnaam
 
-<img src="https://i.ibb.co/2nXpL7p/Schermafbeelding-2021-05-18-om-00-42-55.png" alt="Code screenshot" width="300px"/>
+<img src="https://i.ibb.co/2nXpL7p/Schermafbeelding-2021-05-18-om-00-42-55.png" alt="Code screenshot" width="400px"/>
 
 
