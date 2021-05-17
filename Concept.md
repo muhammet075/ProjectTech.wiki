@@ -1,4 +1,7 @@
-# Het Idee
-Ik ga een app genaamd 'Game Buddy. Bij de app kunnen mensen die gamen elkaar vinden. Mensen die geen of weinig game vrienden hebben moeten elkaar kunnen vinden met behulp van de app. Je meldt je aan met een formulier en daar vul je je naam, telefoonnummer, e-mail en de games die je speelt in.
+## Game Buddy
+Game Buddy is een app waarbij mensen die de zelfde games spelen met elkaar in contact kunnen komen. De gebruiker plaatst een oproep via een formulier en vult zijn gegevens in. De gebruiker vult 4 games in die hij/zij speelt. Daarna komt de oproep van de gebruiker in de dashboard van de app terecht, waarbij andere mensen dat kunnen zien. Als iemand de oproep ziet en de zelfde games speelt, kan de gebruiker op de nummer klikken die op de oproep staan en zo kunnen de gebruikers met elkaar in contact komen en samen gamen.
 
-Daarna komt jouw gegevens in de dashboard waar mensen die game vrienden zoeken jou kunnen vinden. Mensen kunnen filteren op de games en kunnen jou dan specifieker vinden en dan met jou in contact komen.
+
+## Hoe werkt het
+Een gebruiker klikt op de knop 'plaats oproep'. Vervolgens vult de gebruiker een formulier in en vult zijn naam, leeftijd, email, telefoonnummer, console, een bio, een profielfoto en favoriete 4 games die de gebruiker speelt. Dan klikt de gebruiker op aanmelden en wordt zijn gegevens in een card verwerkt en komt het terecht in de dashboard van de app. Hier kunnen andere gebruikers van de app zijn oproep zien en kunnen andere gebruikers in contact komen.
+
