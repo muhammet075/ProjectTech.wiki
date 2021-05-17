@@ -20,6 +20,12 @@ Opgeslagen records:
 * Game 4
 * Profielfoto bestandsnaam
 
+Hieronder staat een schema voor de gebruikers voor in de database
 <img src="https://i.ibb.co/2nXpL7p/Schermafbeelding-2021-05-18-om-00-42-55.png" alt="Code screenshot" width="400px"/>
+
+
+Hieronder wordt de gegevens uit de database gehaald en wordt het met EJS getoond
+<img src="https://https://i.ibb.co/M2dG1Lg/Schermafbeelding-2021-05-18-om-00-49-00.png" alt="Code screenshot" width="400px"/>
+
 
 
