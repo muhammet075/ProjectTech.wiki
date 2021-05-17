@@ -1,4 +1,4 @@
-# EJS - https://ejs.co/
+# <%= EJS => - https://ejs.co/
 
 Voor de app heb ik de templating engine EJS (Embedded JavaScipt Templating) gebruikt. EJS is een makkelijke templating engine, want je definieert HTML in de EJS syntaxis, bijvoorbeeld <%= EJS %>.
 
