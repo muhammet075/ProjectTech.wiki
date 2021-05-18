@@ -33,6 +33,10 @@ autoDisplayen();
 
 Hierboven een ander voorbeeld, de closures zorgt ervoor dat de laatste variabele auto in de functie laat zien, dus het houdt de variabele auto = "Volkswagen". aan en in de console staat dus "Volkswagen".
 
+
+***
+
+
 Ander voorbeeld:
 ```javascript
 // Code van https://developer.mozilla.org/
