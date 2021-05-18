@@ -23,6 +23,14 @@
 * [JavaScript concepts](https://github.com/muhammet075/ProjectTech/wiki/JavaScript-concepts)
 * [Component](https://github.com/muhammet075/ProjectTech/wiki/Component)
 
+## Front-end
+* [Progressive Enhancement](https://github.com/muhammet075/ProjectTech/wiki/Progressive-Enhancement)
+* [Scope](https://github.com/muhammet075/ProjectTech/wiki/Scope)
+* [Context](https://github.com/muhammet075/ProjectTech/wiki/Context)
+* [Hoisting](https://github.com/muhammet075/ProjectTech/wiki/Hoisting)
+* [Closures](https://github.com/muhammet075/ProjectTech/wiki/Closures)
+
+
 ## Meta
 * [Feedback](https://github.com/muhammet075/ProjectTech/wiki/Feedback)
 * [Progress](https://github.com/muhammet075/ProjectTech/wiki/Progress)
