@@ -8,8 +8,6 @@ In JavaScript zijn er twee verschillende scopes:
 * Global Scope
 
 
-***
-
 ## Local Scope
 Variabelen in een local scope zijn dus alleen toegankelijk binnen in de functie.
 
@@ -18,6 +16,7 @@ Voorbeeld:
 // de code hier kan niet de variabel autoNaam gebruiken
 
 function mijnFunctie() {
+
   var autoNaam = "Mercedes";
 
   // de code hier kan wel de variabel autoNaam gebruiken 
@@ -29,6 +28,8 @@ function mijnFunctie() {
 ***
 
 ## Global Scope
+
+Variabelen in een global scope zijn overal toegankelijk, omdat het opgeslagen is over de hele document (root) dus is het overal te gebruiken. 
 
 Voorbeeld:
 ```javascript
