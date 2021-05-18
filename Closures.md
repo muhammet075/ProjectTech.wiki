@@ -9,7 +9,7 @@ Voorbeeld:
 var auto = "Mercedes";
 
 function autoDisplayen() {
-	console.log(auto);
+   console.log(auto);
 };
 
 autoDisplayen();
@@ -22,7 +22,7 @@ Voorbeeld veranderd:
 var auto = "Mercedes";
 
 function autoDisplayen() {
-	console.log(auto);
+   console.log(auto);
 };
 
 auto = "Volkswagen";
