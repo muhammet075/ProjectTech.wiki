@@ -59,4 +59,4 @@ Alles uit de functie kan dus gebruikt worden in de zelfde functie, dat houdt in 
 
 ### Bronnen:
 * Closures - JavaScript | MDN. (2021, 27 april). Developer.Mozilla.Org. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
-* JavaScript Scope. (z.d.). W3Schools. https://www.w3schools.com/js/js_scope.asp
+* JavaScript Function Closures. (z.d.). W3Schools. https://www.w3schools.com/js/js_function_closures.asp
