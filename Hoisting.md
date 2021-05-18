@@ -1,6 +1,6 @@
 # Hoisting
 
-## JavaScript Declarations are Hoisted ### - W3Schools
+## JavaScript Declarations are Hoisted  - W3Schools
 
 Dat betekent dat in JavaScript functies en variabels hoisted zijn. Dat betekent dat declaraties naar het begin van een scope verplaatst worden Bijvoorbeeld als je een variabel of functie wilt aanroepen wat nog niet gedeclareerd is dan werkt dat niet. 
 
@@ -33,4 +33,6 @@ function mijnFunctie(){
 ```
 
 
-
+## Bronnen:
+* JavaScript Hoisting. (z.d.). W3Schools. https://www.w3schools.com/js/js_hoisting.asp
+* bron
