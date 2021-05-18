@@ -30,6 +30,16 @@ function mijnFunctie(){
 //in de console staat nu "Hoi"
 ```
 
+## Ander voorbeeld:
+```javascript
+
+console.log(naam); // undefined
+var naam = "Muhammet";
+
+```
+Het voorbeeld hierboven werkt niet. Omdat het van volgorde wordt uitgevoerd.
+
+
 
 ## Bronnen:
 * JavaScript Hoisting. (z.d.). W3Schools. https://www.w3schools.com/js/js_hoisting.asp
