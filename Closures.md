@@ -16,7 +16,7 @@ autoDisplayen();
 ```
 Hierboven komt dan in de console "Mercedes" te staan.
 
-Ander voorbeeld:
+Voorbeeld veranderd:
 ```javascript
 
 var auto = "Mercedes";
@@ -33,6 +33,21 @@ autoDisplayen();
 
 Hierboven een ander voorbeeld, de closures zorgt ervoor dat de laatste variabele auto in de functie laat zien, dus het houdt de variabele auto = "Volkswagen". aan en in de console staat dus "Volkswagen".
 
+Ander voorbeeld:
+```javascript
+// Code van https://developer.mozilla.org/
+function makeAdder(x) {
+  return function(y) {
+    return x + y;
+  };
+}
+
+var add5 = makeAdder(5);
+var add10 = makeAdder(10);
+
+console.log(add5(2));  // 7
+console.log(add10(2)); // 12
+```
 
 
 ### Bronnen:
