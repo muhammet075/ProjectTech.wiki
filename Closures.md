@@ -9,10 +9,10 @@ Voorbeeld:
 var auto = "Mercedes";
 
 function autoDisplayen() {
-	console.log(auto)
-}
+	console.log(auto);
+};
 
-autoDisplayen()
+autoDisplayen();
 ```
 Hierboven komt dan in de console "Mercedes" te staan.
 
@@ -22,12 +22,12 @@ Ander voorbeeld:
 var auto = "Mercedes";
 
 function autoDisplayen() {
-	console.log(auto)
-}
+	console.log(auto);
+};
 
 auto = "Volkswagen";
 
-autoDisplayen()
+autoDisplayen();
 ```
 
 
