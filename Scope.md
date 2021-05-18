@@ -1,4 +1,4 @@
-# Wat is een Scope
+# Wat is een Scope?
 
 Een scope beheert de beschikbaarheid van een variabel. Een scope verwijst naar de huidige context van een code.
 
