@@ -52,8 +52,11 @@ var add10 = makeAdder(10);
 console.log(add5(2));  // 7
 console.log(add10(2)); // 12
 ```
+Hierboven is er een functie makeAdder met een argument x wat doorgegeven wordt. Het geeft dus een nieuwe functie terug. De functie die het terug geeft met de argumeny y, laat dus de som zien van x en de y.
+
+Alles uit de functie kan dus gebruikt worden in de zelfde functie, dat houdt in dat bijvoorbeeld variabels uit de functie zelf in de functie gebruikt kan worden. Het heeft dus toegang tot alles eigenlijk.
 
 
 ### Bronnen:
 * Closures - JavaScript | MDN. (2021, 27 april). Developer.Mozilla.Org. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
-* bron
+* JavaScript Scope. (z.d.). W3Schools. https://www.w3schools.com/js/js_scope.asp
