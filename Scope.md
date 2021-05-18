@@ -42,3 +42,22 @@ function mijnFunctie() {
 
 ```
 
+Nog een voorbeeld:
+```javascript
+var voetbalTeam = "Ajax";
+
+    function veranderTeam() {
+            voetbalTeam = "Galatasaray";
+        };
+
+    function teamDisplay() {
+            console.log(voetbalTeam);
+        };
+
+    console.log(voetbalTeam); // Laat Ajax zien in de console
+    
+    veranderTeam(); // Team naam wordt veranderd
+    teamDisplay(); // Laat Galatasaray zien in de console
+
+```
+
