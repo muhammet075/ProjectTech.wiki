@@ -25,8 +25,6 @@ function mijnFunctie() {
 ```
 
 
-***
-
 ## Global Scope
 
 Variabelen in een global scope zijn overal toegankelijk, omdat het opgeslagen is over de hele document (root) dus is het overal te gebruiken. 
@@ -61,3 +59,6 @@ var voetbalTeam = "Ajax";
 
 ```
 
+
+## Bronnen:
+* JavaScript Scope. (z.d.-b). W3Schools. https://www.w3schools.com/js/js_scope.asp
