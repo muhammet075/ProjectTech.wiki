@@ -1,6 +1,6 @@
 # Version Control
 
-<img src="https://i.ibb.co/g3dQ3pj/Schermafbeelding-2021-05-19-om-03-56-17.png" alt="Visual Studio code">
+<img src="https://i.ibb.co/g3dQ3pj/Schermafbeelding-2021-05-19-om-03-56-17.png" alt="Visual Studio code" width="300px">
 
 Tijdens het maken van mijn Feature gebruike ik Visual Studio Code 2 als text editor. In die text editor zit al een ingebouwde version control voor Github. In plaats van met command line acties kan je met Visual Studio Code 2 de commandos in de text editor zelf uitvoeren.
 
