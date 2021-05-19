@@ -41,7 +41,7 @@ git commit -m <vertel hier wat je wijzigingen zijn>
 <br/>
 
 
-5. Push het naar Github
+5. Push het naar Github:
 ```
 git push
 ```
