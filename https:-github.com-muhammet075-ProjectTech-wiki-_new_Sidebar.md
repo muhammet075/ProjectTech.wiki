@@ -30,7 +30,6 @@
 * [Database structure](https://github.com/muhammet075/ProjectTech/wiki/Database-structure)
 
 ## Client-side 🖥
-* [JavaScript concepts](https://github.com/muhammet075/ProjectTech/wiki/JavaScript-concepts)
 * [Component](https://github.com/muhammet075/ProjectTech/wiki/Component)
 
 ## Meta
