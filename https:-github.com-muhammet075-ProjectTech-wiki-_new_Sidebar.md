@@ -1,4 +1,7 @@
-## Concept
+## Research 🕵️‍♂️
+
+
+## Concept 💡
 * [Ideas & Concept](https://github.com/muhammet075/ProjectTech/wiki/Concept)
 * [Job Stories](https://github.com/muhammet075/ProjectTech/wiki/Job-Stories)
 * [Requirements](https://github.com/muhammet075/ProjectTech/wiki/Requirements)
@@ -7,14 +10,14 @@
 * [Design & Styling](https://github.com/muhammet075/ProjectTech/wiki/Design-&-Styling)
 * [Wireflow](https://github.com/muhammet075/ProjectTech/wiki/Wireflow) 
 
-## Front-end
+## Front-end 👨🏻‍💻
 * [Scope](https://github.com/muhammet075/ProjectTech/wiki/Scope)
 * [Context](https://github.com/muhammet075/ProjectTech/wiki/Context)
 * [Hoisting](https://github.com/muhammet075/ProjectTech/wiki/Hoisting)
 * [Closures](https://github.com/muhammet075/ProjectTech/wiki/Closures)
 * [Progressive Enhancement](https://github.com/muhammet075/ProjectTech/wiki/Progressive-Enhancement)
 
-## Configuration
+## Configuration ⚙️
 * [Version Control](https://github.com/muhammet075/ProjectTech/wiki/Version-Control)
 * [Text Editor](https://github.com/muhammet075/ProjectTech/wiki/Text-Editor)
 * [Command Line](https://github.com/muhammet075/ProjectTech/wiki/Command-Line)
@@ -22,14 +25,13 @@
 * [Linters](https://github.com/muhammet075/ProjectTech/wiki/Linters)
 * [Deployment](https://github.com/muhammet075/ProjectTech/wiki/Deployment)
 
-## Server-side
+## Server-side 📟
 * [Templating engine](https://github.com/muhammet075/ProjectTech/wiki/Templating-engine)
 * [Database structure](https://github.com/muhammet075/ProjectTech/wiki/Database-structure)
 
-## Client-side
+## Client-side 🖥
 * [JavaScript concepts](https://github.com/muhammet075/ProjectTech/wiki/JavaScript-concepts)
 * [Component](https://github.com/muhammet075/ProjectTech/wiki/Component)
-
 
 ## Meta
 * [Feedback](https://github.com/muhammet075/ProjectTech/wiki/Feedback)
