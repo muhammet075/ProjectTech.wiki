@@ -2,4 +2,4 @@
 
 ![wireflow2](https://user-images.githubusercontent.com/34505894/118870903-518bba80-b8e7-11eb-8d71-b73fe1b03000.png) <br/><br/>
 
-![error paginas](https://i.postimg.cc/mRJzPmJf/error-pagina.png)
+<center><img src="https://i.postimg.cc/mRJzPmJf/error-pagina.png" alt="error paginas" width="300px"></center>
