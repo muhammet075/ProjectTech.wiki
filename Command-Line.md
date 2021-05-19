@@ -10,14 +10,15 @@ npm start
 <br/>
 
 ```
-npm install <npm pakket>
+npm dev
 ```
 <br/>
 
 ```
-npm dev
+npm install <npm pakket>
 ```
 <br/>
+
 
 ```
 npm uninstall <npm pakket>
