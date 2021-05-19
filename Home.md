@@ -2,6 +2,6 @@
 
 ## Game Buddy 🎮<br/>
 
-Welkom bij de Wiki 👋
+Welkom bij de Wiki 👋<br/>
 Dit is mijn feature voor Project Tech, voor mijn studie Communication and Multimedia design. 
 
