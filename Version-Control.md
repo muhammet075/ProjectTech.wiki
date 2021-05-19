@@ -45,3 +45,7 @@ git commit -m <vertel hier wat je wijzigingen zijn>
 ```
 git push
 ```
+<br/>
+
+## Bronnen:
+* Start using Git on the command line | GitLab. (z.d.). Gitlab. https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html
