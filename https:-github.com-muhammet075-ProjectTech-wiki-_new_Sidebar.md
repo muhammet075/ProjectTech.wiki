@@ -1,5 +1,5 @@
 ## Research 🕵️‍♂️
-* [MongoDB gegevens opslaan](https://github.com/muhammet075/ProjectTech/wiki/MongoDB-gegevens-opslaan)
+* [MongoDB gegevens opslaan & displayen](https://github.com/muhammet075/ProjectTech/wiki/MongoDB-gegevens-opslaan-&-displayen)
 * [MongoDB gegevens wijzigen/verwijderen](https://github.com/muhammet075/ProjectTech/wiki/MongoDB-gegevens-wijzigen---verwijderen)
 * [Filteren](https://github.com/muhammet075/ProjectTech/wiki/Filteren)
 * [HTTP Formulieren](https://github.com/muhammet075/ProjectTech/wiki/HTTP-Formulieren)
