@@ -1,4 +1,4 @@
-Voor mijn feature heb ik voor de front-end gedeelte een korte script geschreven. De script zorgt ervoor dat als een gebruiker op de filter knop klikt, dat de div met de formulier voor de filter eigenschap een display block krijgt. Rechtsboven in de div bevindt zich een sluit knop. Als een gebruiker daar op klikt, dan krijgt de div een display none. 
+Voor het front-end gedeelte van mijn feature heb ik ook een korte script geschreven. De script zorgt ervoor dat als een gebruiker op de filter knop klikt, dat de div met de formulier voor de filter eigenschap een display block krijgt. Rechtsboven in de div bevindt zich een sluit knop. Als een gebruiker daar op klikt, dan krijgt de div een display none. 
 
 
 ```javascript
