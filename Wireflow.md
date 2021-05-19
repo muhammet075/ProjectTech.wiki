@@ -5,4 +5,4 @@ Versie 1:
 
 
 Versie 2:
-<img src="https://postimg.cc/Y4jMcFk7" alt="Wireflow"/>
+![Wireflow van App Buddy](https://postimg.cc/Y4jMcFk7)
