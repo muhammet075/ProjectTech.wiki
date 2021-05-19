@@ -13,7 +13,7 @@
 * [Interface - LoFi Prototype](https://github.com/muhammet075/ProjectTech/wiki/Interface---Lo-Fi-Prototype)
 * [Interface - HiFi Prototype](https://github.com/muhammet075/ProjectTech/wiki/Interface---Hi-Fi-Prototype)
 * [Design & Styling](https://github.com/muhammet075/ProjectTech/wiki/Design-&-Styling)
-* [Persona](https://github.com/muhammet075/ProjectTech/wiki/Design-&-Styling)
+* [Persona](https://github.com/muhammet075/ProjectTech/wiki/Persona)
 * [Wireflow](https://github.com/muhammet075/ProjectTech/wiki/Wireflow) 
 
 ## Front-end 👨🏻‍💻
