@@ -5,3 +5,6 @@ Progressive enhancement of ook wel het krachtige methodologie of het ontwerpfilo
 Bij Progressive enhancement wordt bij een website eerst de basis versie gemaakt, dus eerst de focus op HTML. Daarna op CSS enz. De basisversie moet volledig ontwikkeld zijn om te kunnen werken op verouderde browsers, mensen met functiebeperkingen, verschillende schermresoluties etc. 
 
 De informatie en basis interacties horen dus bij alle browsers beschikbaar te zijn en de developers moeten semantisch coderen, dus de broncode moet beperkt worden gehouden. Verbetering en verrijking van de voorkant van de website en werking gebeurd met externe CSS en externe JavaScript bestanden. 
+
+## Bronnen:
+* Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
