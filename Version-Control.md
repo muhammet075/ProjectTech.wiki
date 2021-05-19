@@ -25,7 +25,7 @@ cd <de map van je app>
 ```
 git add . 
 ```
-
+<br/>
 
 3. Laten zien welke veranderingen zijn staged, welke niet, en welke bestanden niet worden bijgehouden door Git:
 ```
