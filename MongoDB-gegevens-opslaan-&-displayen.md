@@ -1,5 +1,7 @@
 Ik heb research gedaan hoe ik gegevens uit mijn HTML formulier in mijn mongo database kan opslaan. Na dat ik mijn database gekoppeld had en variabelen in de .env bestand had gemaakt was ik bezig met een aanmeld formulier te maken. Maar ik wist niet precies hoe ik die gegevens vanuit dat formulier kon opslaan in de database. Dus ben ik op onderzoek gegaan.
 
+## Opslaan
+
 Eerst had ik een schema nodig voor de formulier. Op de website Mongoosejs.com heb ik de documentatie gevolgd en gelezen. Ik had een schema gemaakt met de records en de datatypes had ik gedefinieerd. Bijvoorbeeld bij naam is de type een string. Voor elke veld in mijn formulier had ik dus verwerkt in de schema.
 
 Voorbeeld:
@@ -31,6 +33,8 @@ app.get("/zoeken", (req, res) => {
   })
 })
 ```
+
+## Displayen
 
 Vervolgens met EJS, heb ik met een forEach alle gebruikers uit de tabel gebruiker gehaald en gedsiplayd in vorm van een card. Tussen de foreach heb ik met HTML een card gemaakt, en in de card komt dan de naam enz. in te staan. Ook heb ik onderzoek gedaan hoe ik dus met EJS de gegevens kan displayen.
 
