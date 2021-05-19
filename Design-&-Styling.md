@@ -6,9 +6,10 @@ Bij de app Game Buddy gebruik ik als achtergrond een donkergrijze kleur. Ik gebr
 :root{
     --wit: #ffff;
     --zwart: #000;
-    --grijs: #333333;
+    --grijs: #232323;
     --lichtgrijs: #d3d3d3;
     --geel: #fdae37;
+    --groen: #95e8b1;
 }
 ```
 
