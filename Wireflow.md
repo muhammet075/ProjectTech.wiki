@@ -1,6 +1,6 @@
 # Wireflow
 
-Versie 1:
+Versie 1:<br/>
 ![Wireflow van App Buddy](https://i.ibb.co/n3fv2pD/wireflow.png)
 <br/>
 
