@@ -20,10 +20,12 @@ Hieronder zie je op volgorde de proces met command lines voor version control vo
 cd <de map van je app>
 ```
 
+
 2. De gewijzigde en nieuwe bestanden toevoegen aan in de huidige directory:
 ```
 git add . 
 ```
+
 
 3. Laten zien welke veranderingen zijn staged, welke niet, en welke bestanden niet worden bijgehouden door Git:
 ```
