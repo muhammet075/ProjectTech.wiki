@@ -15,22 +15,27 @@ Ik pusthe regelmatig naar Github, ongeveer na 1 a 2 uurtjes werk. Dit deed ik om
 
 Hieronder zie je op volgorde de proces met command lines voor version control voor op Github, zonder visual studio code dus vanuit je terminal.
 
+1. Navigeer naar de root van je app:
 ```
 cd <de map van je app>
 ```
 
+2. De gewijzigde en nieuwe bestanden toevoegen aan in de huidige directory:
 ```
 git add . 
 ```
 
+3. Laten zien welke veranderingen zijn staged, welke niet, en welke bestanden niet worden bijgehouden door Git:
 ```
 git status
 ```
 
+4. Licht je wijzigingen kort toe:
 ```
 git commit -m <vertel hier wat je wijzigingen zijn>
 ```
 
+5. Push het naar Github
 ```
 git push
 ```
