@@ -19,7 +19,7 @@ Hieronder zie je op volgorde de proces met command lines voor version control vo
 ```
 cd <de map van je app>
 ```
-
+<br/>
 
 2. De gewijzigde en nieuwe bestanden toevoegen aan in de huidige directory:
 ```
@@ -31,11 +31,15 @@ git add .
 ```
 git status
 ```
+<br/>
+
 
 4. Licht je wijzigingen kort toe:
 ```
 git commit -m <vertel hier wat je wijzigingen zijn>
 ```
+<br/>
+
 
 5. Push het naar Github
 ```
