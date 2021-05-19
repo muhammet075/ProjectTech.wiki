@@ -18,3 +18,26 @@ auto.functie();
 
 Hierboven bij het voorbeeldje, This verwijst dus naar het object waar het functie bij hoort.
 
+
+## Call methode
+
+Als je een functie wilt aanroepen, en je wilt deze functie een specifiek object meegeven om 'this' toe te wijzen kun je dit doen met een call.
+
+```javascript
+var sayName = () ={
+ console.log(‘My name is ’ + this.name);
+});
+var Muhammet = {
+name: ‘Muhammet’, 
+age: 22
+};
+```
+
+Als we de call de opdracht geven om sayName functie uit te voeren wordt dat zo gedaan in de onderstaande voorbeeld:
+
+```javascript
+sayName.call(Muhammet);
+```
+
+
+
