@@ -2,12 +2,12 @@
 
 Na dat ik klaar was met mijn feature, heb ik het gedeployed op Heroku. Ik vind Heroku makkelijker dan Digital Ocean om mijn feature daar op te laten zetten en draaien. 
 
+[Mijn feature op Heroku](https://gamebuddy-projecttech.herokuapp.com/)
+
 Op de website van Heroku had ik een account aangemaakt en vervolgens een nieuwe app gemaakt. Ik had regio Europa gekozen en de app heb ik gamebuddy genoemd. Vervolgens heb ik Github gekozen als deployment method, en dat ging vrij makkelijk. Ik moest inloggen met mijn Github account en alles werd automatisch gedeployed.
 
 Daarna moest ik in de Config Vars, variabelen aanmaken die ik in mijn .env bestand heb zitten. Daarna heb ik een Procfile bestand aangemaakt en gepusht naar mijn Github Repository. Ik heb op Heroku ook ingesteld dat als ik iets push, dat het automatisch ook op Heroku wordt gepust. In de Procfile bestand bevindt zich de start commando van mijn feature. Ook moest ik ```process.env.PORT``` toevoegen bij de Port van mijn app zodat het opstart op Heroku.
-
-[Mijn feature op Heroku](https://gamebuddy-projecttech.herokuapp.com/)
-
+<br/>
 
 ## Bronnen:
 * How to Deploy Node App to Heroku from GitHub - FREE in 2021. (2021, 1 januari). [Video]. YouTube. https://www.youtube.com/watch?v=gPOa0LvIwHQ&t=782s
