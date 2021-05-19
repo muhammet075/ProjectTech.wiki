@@ -20,6 +20,23 @@ Opgeslagen records:
 * Game 4
 * Profielfoto bestandsnaam
 
+Structuur:
+```
+* _id: ObjectId
+* naam: String
+* leeftijd: Int
+* email: String
+* telefoon: Int
+* console: String
+* bio: String
+* game1: String
+* game2: String
+* game3: String
+* game4: String
+* img: String
+```
+
+
 Hieronder staat een schema voor de gebruikers voor in de database<br/>
 <img src="https://i.ibb.co/2nXpL7p/Schermafbeelding-2021-05-18-om-00-42-55.png" alt="Code screenshot" width="400px"/><br/>
 <br/>
