@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/34505894/117519819-99384b00-afa5-11eb-975a-19932dbe1c1b.png" height="100" /><br/>
+
 ## Game Buddy
 Game Buddy is een app waarbij mensen die de zelfde games spelen met elkaar in contact kunnen komen. De gebruiker plaatst een oproep via een formulier en vult zijn gegevens in. De gebruiker vult 4 games in die hij/zij speelt. Daarna komt de oproep van de gebruiker in de dashboard van de app terecht, waarbij andere mensen dat kunnen zien. Als iemand de oproep ziet en de zelfde games speelt, kan de gebruiker op de nummer klikken die op de oproep staan en zo kunnen de gebruikers met elkaar in contact komen en samen gamen.
 
