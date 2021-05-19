@@ -18,10 +18,13 @@ Opgeslagen records:
 * Game 2
 * Game 3
 * Game 4
-* Profielfoto bestandsnaam
+* Profielfoto bestandsnaam<br/>
 
 Structuur:
 ```
+
+Database: gamebuddy > Collection: gebruikers:
+
 * _id: ObjectId
 * naam: String
 * leeftijd: Int
