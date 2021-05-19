@@ -13,5 +13,8 @@ Bij de app Game Buddy gebruik ik als achtergrond een donkergrijze kleur. Ik gebr
 }
 ```
 
+Kleurpallet
+<img src="https://i.postimg.cc/VsntFhHh/kleurpallet.png" alt="kleur pallet" width="700px"/>
+
 
 ## Style
