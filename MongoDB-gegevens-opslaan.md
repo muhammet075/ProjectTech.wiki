@@ -22,7 +22,7 @@ Na dat ik de schema had gemaakt, had ik een nieuwe variabel gemaakt waar die sch
 Nu het opgeslagen werd, moest ik laten displayen bij de dashboard pagina. Ik heb ook EJS gebruikt daarvoor. De dashboard pagina met url '/zoeken/ geef ik de gebruikerslijst (de schema) mee met de variabel gebruiker. Vervolgens met een methode gebruiker.find worden alle gebruikers in de database tabel gebruikers gevonden en wordt het naar die route gestuurd.
 
 Voorbeeld:
-```
+```javascript
 app.get("/zoeken", (req, res) => {
   gebruiker.find({}, function(err, gebruikers) {
       res.render("zoeken", {
