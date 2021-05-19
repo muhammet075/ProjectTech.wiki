@@ -15,8 +15,15 @@ Voor mijn app Game Buddy, heb ik eerst een kleurpallet gemaakt. Ik heb als achte
 }
 ```
 
+## Fonts
+Voor mijn feature heb ik twee fonts gebruikt van Google Fonts. Ik heb de font Kanit en Ubunutu gebruikt. Ik vind de fonten mooi staan en het past bij het concept 'gamen' vind ik. Het ziet er ook modern uit.
 
 ## Mobiel design
 
 Mijn feature heb ik alleen gemaakt voor op een mobiele weergave. De div met id app heeft een CSS propertie `max-width: 600px;`.
 De body heb ik een lichtgrijze achtergrond kleur gegeven, dus als je op een desktop mijn app bekijkt dan is het maar maximaal 600 pixels breed en alles wat buiten de app valt heeft de lichtgrijze achtergrond.
+
+
+## Bronnen:
+* Google Font Kanit. (z.d.). Google Fonts. https://fonts.google.com/specimen/Kanit
+* Google Font Ubuntu. (z.d.). Google Fonts. https://fonts.google.com/specimen/Ubuntu
