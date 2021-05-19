@@ -1,4 +1,8 @@
 # Project Tech - Muhammet Kömür
-## Matching App gemaakt met NodeJS
+## Game Buddy 🎮
 
-Tijdens Project Tech wordt er een matching app gemaakt met Node JS.
+<img src="https://user-images.githubusercontent.com/34505894/117519819-99384b00-afa5-11eb-975a-19932dbe1c1b.png" height="100" />
+
+Welkom bij de Wiki 👋
+Dit is mijn feature voor Project Tech, voor mijn studie Communication and Multimedia design. 
+
