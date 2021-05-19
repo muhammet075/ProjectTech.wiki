@@ -1,6 +1,6 @@
 ## Research 🕵️‍♂️
-* [MongoDB gegevens wijzigen/verwijderen](https://github.com/muhammet075/ProjectTech/wiki/MongoDB-gegevens-wijzigen---verwijderen)
 * [MongoDB gegevens opslaan](https://github.com/muhammet075/ProjectTech/wiki/MongoDB-gegevens-opslaan)
+* [MongoDB gegevens wijzigen/verwijderen](https://github.com/muhammet075/ProjectTech/wiki/MongoDB-gegevens-wijzigen---verwijderen)
 * [Filteren](https://github.com/muhammet075/ProjectTech/wiki/Filteren)
 * [HTTP Formulieren](https://github.com/muhammet075/ProjectTech/wiki/HTTP-Formulieren)
 * [Afbeelding uploaden](https://github.com/muhammet075/ProjectTech/wiki/Afbeelding-uploaden)
