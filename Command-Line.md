@@ -12,7 +12,7 @@ npm start
 ```
 npm install <npm pakket>
 ```
-</br>
+<br/>
 
 ```
 npm dev
