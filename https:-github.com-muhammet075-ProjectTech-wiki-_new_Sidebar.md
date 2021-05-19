@@ -7,6 +7,13 @@
 * [Design & Styling](https://github.com/muhammet075/ProjectTech/wiki/Design-&-Styling)
 * [Wireflow](https://github.com/muhammet075/ProjectTech/wiki/Wireflow) 
 
+## Front-end
+* [Scope](https://github.com/muhammet075/ProjectTech/wiki/Scope)
+* [Context](https://github.com/muhammet075/ProjectTech/wiki/Context)
+* [Hoisting](https://github.com/muhammet075/ProjectTech/wiki/Hoisting)
+* [Closures](https://github.com/muhammet075/ProjectTech/wiki/Closures)
+* [Progressive Enhancement](https://github.com/muhammet075/ProjectTech/wiki/Progressive-Enhancement)
+
 ## Configuration
 * [Version Control](https://github.com/muhammet075/ProjectTech/wiki/Version-Control)
 * [Text Editor](https://github.com/muhammet075/ProjectTech/wiki/Text-Editor)
@@ -22,13 +29,6 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/muhammet075/ProjectTech/wiki/JavaScript-concepts)
 * [Component](https://github.com/muhammet075/ProjectTech/wiki/Component)
-
-## Front-end
-* [Progressive Enhancement](https://github.com/muhammet075/ProjectTech/wiki/Progressive-Enhancement)
-* [Scope](https://github.com/muhammet075/ProjectTech/wiki/Scope)
-* [Context](https://github.com/muhammet075/ProjectTech/wiki/Context)
-* [Hoisting](https://github.com/muhammet075/ProjectTech/wiki/Hoisting)
-* [Closures](https://github.com/muhammet075/ProjectTech/wiki/Closures)
 
 
 ## Meta
