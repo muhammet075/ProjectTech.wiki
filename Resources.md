@@ -11,6 +11,8 @@
 * Couto, J. R. (2020, 21 oktober). How to Find & Filter MongoDB Array Elements Using $elemMatch. Studio 3T. https://studio3t.com/knowledge-base/articles/filter-elements-from-mongodb-arrays/
 * Arin Yazilim. (2019, 4 oktober). Yeni Başlayanlar İçin MongoDB (70 Dakika) [Video]. YouTube. https://www.youtube.com/watch?v=ZMgs0wSsfUk
 * SomTea Codes. (2020, 22 september). CRUD with Node JS, Express and Mongo Db 7: Upload images and Files with Multer [Video]. YouTube. https://www.youtube.com/watch?v=sUUgbcHm_3c
+* Marina Kim. (2020, 24 december). Get Data From MongoDB Atlas to HTML using EJS [Video]. YouTube. https://www.youtube.com/watch?v=yH593K9fYvE&t=497s
+* Yazılım Bilimi. (2018, 28 juli). 1 VİDEODA NODE.JS VE NPM - Engin Demiroğ [Video]. YouTube. https://www.youtube.com/watch?v=Gb6h5Up_jO0
 * Font Awesome. (z.d.). Font Awesome. https://fontawesome.com/
 * Google Font Kanit. (z.d.). Google Fonts. https://fonts.google.com/specimen/Kanit
 * Google Font Ubuntu. (z.d.). Google Fonts. https://fonts.google.com/specimen/Ubuntu
