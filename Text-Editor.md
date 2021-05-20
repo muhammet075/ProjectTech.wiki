@@ -10,6 +10,7 @@ Screenshot van Visual Studio Code 2
 
 |      | Visual Studio Code              | Brackets  |
 | ------------- |:-------------:| -----:|
-| Test   | Ja | Nee |
-| Test   | Ja | Nee |
-| Test   | Ja | Nee |
+| Ingebouwde termonal   | Ja | Nee |
+| Ingebouwde version control   | Ja | Nee |
+| Ingebouwde debug console   | Ja | Nee |
+| Plugins installeren   | Ja | Ja |
