@@ -35,4 +35,5 @@
 * How can I get Express.js to 404 only on missing routes? (2012, 16 juli). Stack Overflow. https://stackoverflow.com/questions/11500204/how-can-i-get-express-js-to-404-only-on-missing-routes
 * Michael Kitas. (2021, 1 januari). How to Deploy Node App to Heroku from GitHub - FREE in 2021 [Video]. YouTube. https://www.youtube.com/watch?v=gPOa0LvIwHQ
 * Watmore, J. (2018, 6 december). Deploy to Heroku - Node + Mongo API for Authentication, Registration and User Management. Jason Watmore’s Blog. https://jasonwatmore.com/post/2018/12/06/deploy-to-heroku-node-mongo-api-for-authentication-registration-and-user-management
+* Michalsnik. (z.d.). AOS - Animate on scroll library. Animate on scroll. https://michalsnik.github.io/aos/
 
