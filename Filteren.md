@@ -4,6 +4,30 @@ Na dat alles opgeslagen en gedisplayd, verwijderd en gewijzigd kon worden wilde 
 
 Eerst heb ik een filter popup gemaakt met HTML/CSS, met een formulier erin met 1 veld voor de console. In de input field select heb ik alle console mogelijkheden gezet waar de gebruikers zich bij aanmelden. Ik maakte een filter variabel van `req.body.consolefilter` en met dat maakte ik querys om te sturen naar mongo en te zoeken in de database. Eerst maakte ik een lege query voor dat als de optie 'Alles' is aangevingt, dus dan moet je alle records krijgen. Dat stopte ik in de if statement. Bij de else statement heb ik die filter variabel in de query gezet, dus dan wordt in de database alleen op die soort console gezocht. Als het gevonden is heb ik met `.lean`, de querry omgezet in objecten om het te displayen. Daarna heb ik die gegevens met `res.render` gestuurd naar de dashboard pagina.
 
+Voorbeeld:
+```javascript
+const consoleFilter = req.body.consolefilter
+  let query = {
+       //leeg 
+  }
+
+if (consoleFilter === "Alle") {
+    query = {
+       //leeg
+     }
+  } else {
+      query = {
+      console: consoleFilter
+  }
+}
+
+const gebruikers = await gebruiker.find(query).lean()
+
+res.render("zoeken", {
+    gebruikersLijst: gebruikers,
+    consoleFilter
+})
+```
 
 
 
