@@ -20,7 +20,7 @@ Daarna heb ik ervoor gezorgd dat afbeeldingen bij hun titel ook de huidige datum
 ```
 
 Ook moet je bij de route aangeven dat er een afbeelding geupload kan worden:
-```
+```javascript
 app.post("/aanmelden", upload.single("image"), async (req, res) => {
 ```
 
