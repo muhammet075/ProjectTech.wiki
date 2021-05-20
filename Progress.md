@@ -1,31 +1,27 @@
 # Progress
 
 ### Week 1
-* test
-* test
-* test
+* NodeJS geinstalleerd
+* NodeJS Server lokaal opgezet
+* Spelen met NodeJS
 <br/>
 
 ### Week 2
-* test
-* test
-* test
+* Concept bedenken voor mijn feature
+* Opdrachten maken voor NodeJS
 <br/>
 
 ### Week 3
-* test
-* test
-* test
+* Concept uitwerken voor mijn feature
+* Begin maken met programmeren voor mijn feature
+* Opdrachten maken voor NodeJS
 <br/>
 
 ### Week 4
-* test
-* test
-* test
+* Aan mijn feature werken
+* Opdrachten maken voor NodeJS
 <br/>
 
 ### Week 5
-* test
-* test
-* test
+* Aan mijn feature werken
 <br/>
