@@ -10,7 +10,6 @@
 * Mongoose v5.12.10: Mongoose Tutorials: Faster Mongoose Queries With Lean. (z.d.). Mongoose. https://mongoosejs.com/docs/tutorials/lean.html
 * Couto, J. R. (2020, 21 oktober). How to Find & Filter MongoDB Array Elements Using $elemMatch. Studio 3T. https://studio3t.com/knowledge-base/articles/filter-elements-from-mongodb-arrays/
 * Arin Yazilim. (2019, 4 oktober). Yeni Başlayanlar İçin MongoDB (70 Dakika) [Video]. YouTube. https://www.youtube.com/watch?v=ZMgs0wSsfUk
-* 
 * SomTea Codes. (2020, 22 september). CRUD with Node JS, Express and Mongo Db 7: Upload images and Files with Multer [Video]. YouTube. https://www.youtube.com/watch?v=sUUgbcHm_3c
 * Font Awesome. (z.d.). Font Awesome. https://fontawesome.com/
 * Google Font Kanit. (z.d.). Google Fonts. https://fonts.google.com/specimen/Kanit
