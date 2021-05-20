@@ -1,4 +1,6 @@
 # Bronnen:
+* Node.js Tutorial. (z.d.). W3Schools. https://www.w3schools.com/nodejs/
+* Team, M. D. (z.d.). Welcome to the. MongoDB Documentation. https://docs.mongodb.com/
 * Mongoose v5.12.10: Schemas. (z.d.). Mongoose. https://mongoosejs.com/docs/guide.html
 * Array.prototype.forEach() - JavaScript | MDN. (2021, 5 mei). MDN. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach
 * Sev, C. (2021, 11 mei). How To Use EJS to Template Your Node Application. DigitalOcean. https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
@@ -26,3 +28,7 @@
 * Start using Git on the command line | GitLab. (z.d.). Gitlab. https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html
 * Getting Started with ESLint. (z.d.). ESLint - Pluggable JavaScript Linter. https://eslint.org/docs/user-guide/getting-started
 * How to Deploy Node App to Heroku from GitHub - FREE in 2021. (2021, 1 januari). [Video]. YouTube. https://www.youtube.com/watch?v=gPOa0LvIwHQ&t=782s
+* How can I get Express.js to 404 only on missing routes? (2012, 16 juli). Stack Overflow. https://stackoverflow.com/questions/11500204/how-can-i-get-express-js-to-404-only-on-missing-routes
+* Michael Kitas. (2021, 1 januari). How to Deploy Node App to Heroku from GitHub - FREE in 2021 [Video]. YouTube. https://www.youtube.com/watch?v=gPOa0LvIwHQ
+* Watmore, J. (2018, 6 december). Deploy to Heroku - Node + Mongo API for Authentication, Registration and User Management. Jason Watmore’s Blog. https://jasonwatmore.com/post/2018/12/06/deploy-to-heroku-node-mongo-api-for-authentication-registration-and-user-management
+
