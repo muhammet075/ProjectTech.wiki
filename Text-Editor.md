@@ -6,7 +6,7 @@ Voordat ik met Project Tech begon gebruikte ik <a href="http://brackets.io/">Bra
 Screenshot van Visual Studio Code 2
 <img src="https://i.ibb.co/C70v7bc/r-Schermafbeelding-2021-05-18-om-01-07-05.png" alt="Screenshot van Visual Code" width="700px"/>
 
-##Verschillen tussen Visual Studio Code & Brackets
+## Verschillen
 
 |      | Visual Studio Code              | Brackets  |
 | ------------- |:-------------:| -----:|
