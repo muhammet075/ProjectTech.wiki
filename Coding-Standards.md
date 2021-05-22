@@ -1,23 +1,53 @@
 # Coding Standards
 
-Hoe schrijf je nette code? Waar moet je op letten om nette code te schrijven? Op artikel op de website Webwereld heb ik onderzoek gedaan hoe je het beste nette code kan schrijven.
+Hoe schrijf je nette code? Waar moet je op letten om nette code te schrijven? Op een blog van Alex Devero heb ik onderzoek gedaan hoe je het beste nette code kan schrijven. 
 
 1. Make code readable for people
-Maak de code leesbaar voor andere mensen. Dit kan je doen door commentaar toe te voegen aan je code. Bijvoorbeeld:
+Maak de code leesbaar voor andere mensen. Dit kan je doen door whitespaces, spaties te gebruiken.
+<br/>
+
+2. Use meaningful names for variables, functions and methods
+Geef variabelen, functies en methodes een geschikte en passende naam. Bijvoorbeeld:
 ```javascript
-//Als er geklikt wordt op de knop, dan wordt mijnFunctie uitgevoerd
-button.addEventListener("click", mijnFunctie);
+const voorNaam = "Muhammet";
+const achterNaam = "Komur";
 ```
+<br/>
 
-Clean code schrijven is als je netjes en overzichtelijk codeert. Andere developers of teammates van een project moeten jouw code kunnen lezen en begrijpen als zij ooit met jouw code mee te maken gaan krijgen. Je code kan wel werken en functioneel zijn maar het moet wel netjes en geordend zijn.
+3. Let one function or method perform only one task
+Laat functies en methodes maar 1 taak hebben.
+```javascript
+// Voorbeeld 1: aftrekken
+function subtract(x, y) {
+    return x - y;
+}
 
-Hoe kan je clean code schrijven?
+// Voorbeeld 2: vermenigvuldiging
+function multiply(x, y) {
+    return x * y;
+}
+```
+<br/>
 
-* Gebruik Camelcasen, dus begin een woord met een kleine letter en dan de volgende woord met een hoofdletter, dus bijvoorbeeld: 'autoNaam'.
-* Blijf consistent met "" of '', 
-* Blijf consistent met ;
-* Maak een goede map structuur
+4. Use comments for clarification 
+Voeg commentaar toe aan je code, hierdoor begrijpen mensen het makkelijker. Bijvoorbeeld:
+```javascript
+//Als er geklikt wordt op de knop, dan wordt showData uitgevoerd
+button.addEventListener("click", showData);
+```
+<br/>
 
+5. Be consistent
+Blijf consistent. Als je specifieke codes of stijlen leuk vindt, moet je er ook aan houden en deze overal gebruiken. Bijvoorbeeld gebruik je ';'? Gebruik deze overal. Gebruik je camelCasing? Gebruik dan dit overal.
+<br/>
+
+6. Review your code regularly
+Als je klaar bent met je schone, nette code dan moet je ervoor zorgen dat het zo schoon en net blijft. Schone en nette code vereist onderhoud. Als je iets schrijft, moet je het regelmatig herzien, opschonen en proberen het te verbeteren. als we onze oude code niet herzien en bijwerken, zal deze snel verouderd raken, waardoor het weer slordig gaat staan.
+<br/>
+
+
+## Bronnen:
+* Devero, A. (2017, 28 november). 6 Simple Tips on How to Start Writing Clean Code. Alex Devero Blog. https://blog.alexdevero.com/6-simple-tips-writing-clean-code/
 
 
 
