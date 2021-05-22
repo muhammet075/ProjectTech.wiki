@@ -20,12 +20,12 @@ Laat functies en methodes maar 1 taak hebben. Bijvoorbeeld:
 // Voorbeeld 1: aftrekken
 function subtract(x, y) {
     return x - y;
-}
+};
 
 // Voorbeeld 2: vermenigvuldiging
 function multiply(x, y) {
     return x * y;
-}
+};
 ```
 <br/>
 
