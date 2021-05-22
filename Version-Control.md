@@ -21,8 +21,6 @@ Eerst pullde ik mijn repository naar Visual Studio Code. Ik haal dus de laatste 
 Ik pusthe regelmatig naar Github, ongeveer na 1 a 2 uurtjes werk. Dit deed ik om zo veel mogelijk de laatste versie van mijn feature op Github te zetten, stel ik werk verder en de app werkt niet meer dan kan ik de meest recente versie van mijn feature via Github terug pullen.
 
 
-***
-
 ## Command lines
 
 Hieronder zie je op volgorde de proces met command lines voor version control voor op Github, zonder visual studio code dus vanuit je terminal.
@@ -59,6 +57,14 @@ git push
 ```
 <br/>
 
+Overige belangrijke Git command lines zijn:
+*`git clone` - een repository naar je lokale omgeving klonen
+*`git pull` - de laatste versie opvragen
+*`git init` - een nieuwe repository maken
+*`git rm` - verwijderd de bestanden van je directory
+
+
 ## Bronnen:
 * Start using Git on the command line | GitLab. (z.d.). Gitlab. https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html
 * How does Git work? (z.d.). [Illustratie]. https://medium.com/. https://medium.com/@sahoosunilkumar/how-does-git-works-5cc8444ea383
+* Kappagantula, S. (2021, 13 mei). Top 20 Git Commands With Examples. Dzone.Com. https://dzone.com/articles/top-20-git-commands-with-examples
