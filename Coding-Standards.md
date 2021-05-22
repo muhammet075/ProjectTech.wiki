@@ -22,8 +22,8 @@ function aftrekken(x, y) {
     return x - y;
 };
 
-// Voorbeeld 2: vermenigvuldiging
-function vermenigvuldiging(x, y) {
+// Voorbeeld 2: vermenigvuldigen
+function vermenigvuldigen(x, y) {
     return x * y;
 };
 ```
