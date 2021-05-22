@@ -35,9 +35,9 @@ De terminal, de ingebouwde version control en de debug console in Visual Code wa
 
 ## Thema
 
-Ook heb ik mijn thema veranderd, ik heb een donker blauwe thema gebruikt. Ik vind dit heel relaxend voor mijn ogen en ik vind het lekkerder werken met donker blauw als achtergrond kleur. Dat geeft mijn ogen meer rust.
+Ook heb ik mijn thema veranderd, ik heb een donker blauwe thema gebruikt. Ik vind dit heel relaxend voor mijn ogen en ik vind het lekkerder werken met donker blauw als achtergrond kleur. Dat geeft mijn ogen meer rust. Bovenaan op deze pagina staat er een screenshot van mijn code met Visual Studio Code, daar gebruikte ik nog de standaard default thema. Op de screenshot hier onder staat de nieuwe die ik gebruik.
 
-<img src="https://i.ibb.co/0FtM2xY/thema.png" alt="Thema Vsc" width="500px"/>
+<img src="https://i.ibb.co/0FtM2xY/thema.png" alt="Thema Vsc" width="700px"/>
 
 ## Bronnen:
 * Ghimire, B. (2021, 4 mei). 10 Best Code and Text Editors for Web Developers. Geekflare. https://geekflare.com/code-text-editors/
