@@ -10,7 +10,7 @@ Een text editor is een programma op je computer waarbij je kan coderen met versc
 * Atom Editor
 * Notepad++ <br/>
 (bron: https://geekflare.com/code-text-editors/)
-
+<br/>
 
 
 # Visual Studio Code 2
