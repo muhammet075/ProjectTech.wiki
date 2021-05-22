@@ -18,12 +18,12 @@ const achterNaam = "Komur";
 Laat functies en methodes maar 1 taak hebben. Bijvoorbeeld:
 ```javascript
 // Voorbeeld 1: aftrekken
-function subtract(x, y) {
+function aftrekken(x, y) {
     return x - y;
 };
 
 // Voorbeeld 2: vermenigvuldiging
-function multiply(x, y) {
+function vermenigvuldiging(x, y) {
     return x * y;
 };
 ```
