@@ -15,7 +15,7 @@ Om Git te gebruiken wordt ook command lines gebruikt. Bijvoorbeeld om een projec
 Ik heb met de terminal die in Visual Studio Code 2 ingebouwd zit mee gewerkt met Command Lines. Ik ging met Git werken en om met Git te werken gebruik je command lines. De terminal van Visual Code 2 vind ik heel goed werken en ook handig werken. Het bevindt zich in dezelfde venster en is gewoon makkelijk te bereiken. Je hoeft dus niet steeds van scherm te wisselen als je bijvoorbeeld met de terminal van Mac werkt.
 
 
-Command lines wat ik vaak gebruikte:
+Command lines wat ik gebruikte voor mijn NodeJS server:
 ```
 npm start
 ```
@@ -36,6 +36,27 @@ npm install <npm pakket>
 npm uninstall <npm pakket>
 ```
 
+
+Command lines wat ik gebruikte voor Git:
+
+```
+git add 
+```
+<br/>
+
+```
+git pull
+```
+<br/>
+
+```
+git init
+```
+<br/>
+```
+git push
+```
+<br/>
 
 ## Bronnen: 
 * What is CLI. (z.d.). W3Schools. https://www.w3schools.com/whatis/whatis_cli.asp
