@@ -36,4 +36,5 @@
 * Michael Kitas. (2021, 1 januari). How to Deploy Node App to Heroku from GitHub - FREE in 2021 [Video]. YouTube. https://www.youtube.com/watch?v=gPOa0LvIwHQ
 * Watmore, J. (2018, 6 december). Deploy to Heroku - Node + Mongo API for Authentication, Registration and User Management. Jason Watmore’s Blog. https://jasonwatmore.com/post/2018/12/06/deploy-to-heroku-node-mongo-api-for-authentication-registration-and-user-management
 * Michalsnik. (z.d.). AOS - Animate on scroll library. Animate on scroll. https://michalsnik.github.io/aos/
-
+* How does Git work? (z.d.). [Illustratie]. https://medium.com/. https://medium.com/@sahoosunilkumar/how-does-git-works-5cc8444ea383
+* Kappagantula, S. (2021, 13 mei). Top 20 Git Commands With Examples. Dzone.Com. https://dzone.com/articles/top-20-git-commands-with-examples
