@@ -8,7 +8,7 @@ Een text editor is een programma op je computer waarbij je kan coderen met versc
 * Brackets
 * Sublime Text
 * Atom Editor
-* Notepad++
+* Notepad++ <br/>
 (bron: https://geekflare.com/code-text-editors/)
 
 
@@ -29,3 +29,6 @@ Screenshot van Visual Studio Code 2
 | Ingebouwde version control   | Ja | Nee |
 | Ingebouwde debug console   | Ja | Nee |
 | Plugins installeren   | Ja | Ja |
+
+## Bronnen:
+* Ghimire, B. (2021, 4 mei). 10 Best Code and Text Editors for Web Developers. Geekflare. https://geekflare.com/code-text-editors/
