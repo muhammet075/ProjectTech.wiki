@@ -38,3 +38,4 @@
 * Michalsnik. (z.d.). AOS - Animate on scroll library. Animate on scroll. https://michalsnik.github.io/aos/
 * How does Git work? (z.d.). [Illustratie]. https://medium.com/. https://medium.com/@sahoosunilkumar/how-does-git-works-5cc8444ea383
 * Kappagantula, S. (2021, 13 mei). Top 20 Git Commands With Examples. Dzone.Com. https://dzone.com/articles/top-20-git-commands-with-examples
+* Ghimire, B. (2021, 4 mei). 10 Best Code and Text Editors for Web Developers. Geekflare. https://geekflare.com/code-text-editors/
