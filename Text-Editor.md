@@ -25,10 +25,19 @@ Screenshot van Visual Studio Code 2
 
 |      | Visual Studio Code              | Brackets  |
 | ------------- |:-------------:| -----:|
-| Ingebouwde termonal   | Ja | Nee |
+| Ingebouwde terminal   | Ja | Nee |
 | Ingebouwde version control   | Ja | Nee |
 | Ingebouwde debug console   | Ja | Nee |
 | Plugins installeren   | Ja | Ja |
+
+
+De terminal, de ingebouwde version control en de debug console in Visual Code waren de hoofdredenen voor mij om over te stappen op Visual studio code.
+
+## Thema
+
+Ook heb ik mijn thema veranderd, ik heb een donker blauwe thema gebruikt. Ik vind dit heel relaxend voor mijn ogen en ik vind het lekkerder werken met donker blauw als achtergrond kleur. Dat geeft mijn ogen meer rust.
+
+<img src="https://i.ibb.co/0FtM2xY/thema.png" alt="Thema Vsc" width="500px"/>
 
 ## Bronnen:
 * Ghimire, B. (2021, 4 mei). 10 Best Code and Text Editors for Web Developers. Geekflare. https://geekflare.com/code-text-editors/
