@@ -45,9 +45,15 @@ Blijf consistent. Als je specifieke codes of stijlen leuk vindt, moet je er ook 
 Als je klaar bent met je schone, nette code dan moet je ervoor zorgen dat het zo schoon en net blijft. Schone en nette code vereist onderhoud. Als je iets schrijft, moet je het regelmatig herzien, opschonen en proberen het te verbeteren. als we onze oude code niet herzien en bijwerken, zal deze snel verouderd raken, waardoor het weer slordig gaat staan.
 <br/>
 
+## Tips van mij zelf:
+* Gebruik 1 taal voor je variabelen, Engels of Nederlands.
+* Gebruik '' of "".
+* Gebruik overal ; of gebruik het niet.
+* Let op de spaties, witregels, enters enz.
+* Gebruik een code cleaner, bijvoorbeeld voor HTML: https://html-cleaner.com/js/
 
 ## Bronnen:
 * Devero, A. (2017, 28 november). 6 Simple Tips on How to Start Writing Clean Code. Alex Devero Blog. https://blog.alexdevero.com/6-simple-tips-writing-clean-code/
-
+* JavaScript Cleaner - Free Online JS Beautifyer. (z.d.). HTML, CSS, JavaScript Cleaner. https://html-cleaner.com/js/
 
 
