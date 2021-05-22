@@ -50,6 +50,7 @@ Als je klaar bent met je schone, nette code dan moet je ervoor zorgen dat het zo
 * Gebruik '' of "".
 * Gebruik overal ; of gebruik het niet.
 * Let op de spaties, witregels, enters enz.
+* Gebruik camelCasing, dat leest makkelijker vooral als je meerdere woorden hebt in een functie.
 * Gebruik een code cleaner, bijvoorbeeld voor HTML: https://html-cleaner.com/js/
 
 ## Bronnen:
