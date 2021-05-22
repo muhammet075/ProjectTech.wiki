@@ -1,6 +1,8 @@
 
 # Deployment
 
+Mijn feature is klaar, alleen het werkt lokaal dus op mijn eigen laptop. Ik wil dat andere mensen ook mijn werk kunnen zien. Hierdoor moet ik mijn NodeJS server deployen. Dat betekent dat ik mijn systeempje openbaar moet gaan laten krijgen zodat ook andere mensen erop kunnen. Met een Cloud Application Platform zoals Heroku kan je je lokale servers laten draaien op een cloud omgeving waardoor iedereen er bij kan.
+
 Na dat ik klaar was met mijn feature, heb ik het gedeployed op Heroku. Ik vind Heroku makkelijker dan Digital Ocean om mijn feature daar op te laten zetten en draaien. 
 
 [Mijn feature op Heroku](https://gamebuddy-projecttech.herokuapp.com/)
