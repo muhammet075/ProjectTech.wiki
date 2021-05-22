@@ -3,7 +3,7 @@
 Een text editor is een programma op je computer waarbij je kan coderen met verschillende talen zoals programmer talen, opmaak talen, script talen enz. Er bestaan verschillende text editors met allerlei verschillen. De ene heeft net andere features en plug-ins dan de andere. De ene vind de andere weer er net beter eruit zien.
 
 
-# 5 Populairste text editors
+## 5 Populairste text editors
 * Visual Studio Code
 * Brackets
 * Sublime Text
