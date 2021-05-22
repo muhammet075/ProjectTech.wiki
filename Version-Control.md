@@ -8,7 +8,7 @@ Op Github kunnen mensen hun apps / software delen met de rest van de wereld. Hie
 
 Bestanden op Git kunnen commited/toegewijd, modified/veranderd en staged (voorbereiding voor commit) zijn. 
 
-![Git](https://miro.medium.com/max/3200/1*2QHqhirz3VbOCjfEwFbVXA.png)
+<img src="https://miro.medium.com/max/3200/1*2QHqhirz3VbOCjfEwFbVXA.png" alt="Git" width="500px"/>
 
 # Mijn feature
 
