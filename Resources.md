@@ -42,3 +42,7 @@
 * What is CLI. (z.d.). W3Schools. https://www.w3schools.com/whatis/whatis_cli.asp
 * Commin Git Commands. (z.d.). [Illustratie]. Cloudinary. https://res.cloudinary.com/practicaldev/image/fetch/s--ShHSfi-a--/c_imagga_scale,f_auto,fl_progressive,h_900,q_auto,w_1600/https://cl.ly/1N2U2i2Z2C16/Image%25202018-04-11%2520at%252012.47.23%2520PM.png
 * JavaScript Cleaner - Free Online JS Beautifyer. (z.d.). HTML, CSS, JavaScript Cleaner. https://html-cleaner.com/js/
+* Getting Started with ESLint. (z.d.). ESLint - Pluggable JavaScript Linter. https://eslint.org/docs/user-guide/getting-started
+* Zeunert, M. (2015, 3 november). What are JavaScript linters? JavaScript Code Readability. https://www.codereadability.com/what-are-javascript-linters/
+* T. (2020, 23 september). What Is a Linter? Here’s a Definition and Quick-Start Guide. AI-Driven E2E Automation with Code-like Flexibility for Your Most Resilient Tests. https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
+* npm: eslint. (2021, 22 mei). Npm. https://www.npmjs.com/package/eslint
