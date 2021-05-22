@@ -41,3 +41,4 @@
 * Ghimire, B. (2021, 4 mei). 10 Best Code and Text Editors for Web Developers. Geekflare. https://geekflare.com/code-text-editors/
 * What is CLI. (z.d.). W3Schools. https://www.w3schools.com/whatis/whatis_cli.asp
 * Commin Git Commands. (z.d.). [Illustratie]. Cloudinary. https://res.cloudinary.com/practicaldev/image/fetch/s--ShHSfi-a--/c_imagga_scale,f_auto,fl_progressive,h_900,q_auto,w_1600/https://cl.ly/1N2U2i2Z2C16/Image%25202018-04-11%2520at%252012.47.23%2520PM.png
+* JavaScript Cleaner - Free Online JS Beautifyer. (z.d.). HTML, CSS, JavaScript Cleaner. https://html-cleaner.com/js/
