@@ -15,7 +15,7 @@ const achterNaam = "Komur";
 <br/>
 
 3. Let one function or method perform only one task.<br/>
-Laat functies en methodes maar 1 taak hebben.
+Laat functies en methodes maar 1 taak hebben. Bijvoorbeeld:
 ```javascript
 // Voorbeeld 1: aftrekken
 function subtract(x, y) {
