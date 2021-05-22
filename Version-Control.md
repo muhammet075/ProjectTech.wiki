@@ -58,10 +58,10 @@ git push
 <br/>
 
 Overige belangrijke Git command lines zijn:
-*`git clone` - een repository naar je lokale omgeving klonen
-*`git pull` - de laatste versie opvragen
-*`git init` - een nieuwe repository maken
-*`git rm` - verwijderd de bestanden van je directory
+* `git clone` - een repository naar je lokale omgeving klonen* 
+* `git pull` - de laatste versie opvragen
+* `git init` - een nieuwe repository maken
+* `git rm` - verwijderd de bestanden van je directory
 
 
 ## Bronnen:
