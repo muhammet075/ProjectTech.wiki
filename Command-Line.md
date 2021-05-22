@@ -35,7 +35,7 @@ npm install <npm pakket>
 ```
 npm uninstall <npm pakket>
 ```
-
+<br/>
 
 Command lines wat ik gebruikte voor Git:
 
