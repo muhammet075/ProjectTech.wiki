@@ -53,11 +53,10 @@ Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pag
 
 
 <div float="left">
-<img src="https://i.ibb.co/KhhGQHD/verwijderen.png" alt="verwijderen" width="100px">
-<img src="https://i.ibb.co/C1TZ2CP/filter.png" alt="filteren" width="100px">
+<img src="https://i.ibb.co/C1TZ2CP/filter.png" alt="filteren" width="300px">
 <img src="https://i.ibb.co/DzjQpBC/js.png" alt="JS code" height="200px">
 </div>
-Vervolgens heb ik met frontend JavaScript 2 popups gemaakt
+Vervolgens heb ik met frontend JavaScript een filter popup gemaakt. Hierdoor is er meer interactie op tussen de pagina en de gebruiker.
 
 ## Bronnen:
 * Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
