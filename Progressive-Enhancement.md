@@ -13,13 +13,13 @@ Volgens een artikel op de website van freecodecamp heeft Progressive enhancement
 * Sparse, semantic markup contains all content
 * Enhanced layout is provided by externally linked CSS
 * Enhanced behavior is provided by unobtrusive, externally linked JavaScript
-* End-user web browser preferences are respected<br/>
+* End-user web browser preferences are respected<br/><br/>
 
+
+## Hoe kun je Progressive Enhancement toepassen
 
 <img src="https://blog.teamtreehouse.com/wp-content/uploads/2014/11/progressive-enhancement.png" alt="Progressive Enhancement" width="300px"/><br/>
 (bron: https://blog.teamtreehouse.com/progressive-enhancement-past-present-future)
-
-## Hoe kun je Progressive Enhancement toepassen
 
 ### Fase 1 - HTML
 Structural<br/>
