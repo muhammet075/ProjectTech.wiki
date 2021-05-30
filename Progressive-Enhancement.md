@@ -39,6 +39,7 @@ Afbeelding om de fases hierboven te verduidelijken.<br/>
 
 In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enhancement. Hieronder staat hoe ik dat gedaan heb.
 
+### HTML
 <div float="left">
 <img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="300px">
 <img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="300px">
@@ -46,6 +47,7 @@ In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enh
 Hierboven heb ik een card gemaakt voor de gebruikers die zich aanmelden op de app. Dit is gemaakt met alleen HTML en EJS.<br/><br/>
 
 
+### CSS
 <div float="left">
 <img src="https://i.ibb.co/DfrrkFg/card-methtml.png" alt="HTML met CSS" width="300px">
 <img src="https://i.ibb.co/YQrbf3w/css.png" alt="CSS code" height="400px">
@@ -53,6 +55,7 @@ Hierboven heb ik een card gemaakt voor de gebruikers die zich aanmelden op de ap
 Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pagina te verbeteren en om het aantrekkelijker te maken.<br/><br/>
 
 
+### JavaScript
 <div float="left">
 <img src="https://i.ibb.co/C1TZ2CP/filter.png" alt="filteren" width="300px">
 <img src="https://i.ibb.co/DzjQpBC/js.png" alt="JS code" height="300px">
