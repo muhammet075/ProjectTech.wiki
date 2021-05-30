@@ -39,17 +39,17 @@ Afbeelding om de fases hierboven te verduidelijken.<br/>
 In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enhancement. Hieronder staat hoe ik dat gedaan heb.
 
 <div float="left">
-<img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="200px">
-<img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="200px">
+<img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="300px">
+<img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="300px">
 </div>
-Hierboven heb ik de gebruiker card gemaakt met HTML en EJS.<br/>
+Hierboven heb ik de gebruiker card gemaakt met HTML en EJS.<br/><br/>
 
 
 <div float="left">
-<img src="https://i.ibb.co/DfrrkFg/card-methtml.png" alt="HTML met CSS" width="200px">
-<img src="https://i.ibb.co/YQrbf3w/css.png" alt="CSS code" height="200px">
+<img src="https://i.ibb.co/DfrrkFg/card-methtml.png" alt="HTML met CSS" width="300px">
+<img src="https://i.ibb.co/YQrbf3w/css.png" alt="CSS code" height="300px">
 </div>
-Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pagina te verbeteren.
+Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pagina te verbeteren.<br/><br/>
 
 
 <div float="left">
