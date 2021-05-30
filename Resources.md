@@ -46,3 +46,5 @@
 * Zeunert, M. (2015, 3 november). What are JavaScript linters? JavaScript Code Readability. https://www.codereadability.com/what-are-javascript-linters/
 * T. (2020, 23 september). What Is a Linter? Here’s a Definition and Quick-Start Guide. AI-Driven E2E Automation with Code-like Flexibility for Your Most Resilient Tests. https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
 * npm: eslint. (2021, 22 mei). Npm. https://www.npmjs.com/package/eslint
+* freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+* Smith, B. U. (z.d.). Progressive Enhancement Pistachio sponge cake [Illustratie]. Dribbble. https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake
