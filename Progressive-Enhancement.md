@@ -14,6 +14,7 @@ Progressive enhancement heeft een aantal kern principes:
 * Enhanced layout is provided by externally linked CSS
 * Enhanced behavior is provided by unobtrusive, externally linked JavaScript
 * End-user web browser preferences are respected<br/>
+
 (bron: https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
 
 
