@@ -46,6 +46,7 @@ In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enh
 </div>
 Hierboven heb ik een card gemaakt voor de gebruikers die zich aanmelden op de app. Dit is gemaakt met alleen HTML en EJS.<br/><br/>
 
+***
 
 ### CSS
 <div float="left">
@@ -54,6 +55,7 @@ Hierboven heb ik een card gemaakt voor de gebruikers die zich aanmelden op de ap
 </div>
 Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pagina te verbeteren en om het aantrekkelijker te maken.<br/><br/>
 
+***
 
 ### JavaScript
 <div float="left">
