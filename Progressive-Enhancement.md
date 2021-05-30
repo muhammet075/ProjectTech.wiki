@@ -38,7 +38,7 @@ Afbeelding om de fases hierboven te verduidelijken.<br/>
 
 In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enhancement. Hieronder staat hoe ik dat gedaan heb.
 
-<div style="display:flex;">
+<div style="display:flex">
 <img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="300px">
 <img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="300px">
 </div>
