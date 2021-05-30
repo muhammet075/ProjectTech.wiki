@@ -18,15 +18,21 @@ Progressive enhancement heeft een aantal kern principes:
 (bron: https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
 
 
+<img src="https://blog.teamtreehouse.com/wp-content/uploads/2014/11/progressive-enhancement.png" alt="Progressive Enhancement"/><br/>
+(bron: https://blog.teamtreehouse.com/progressive-enhancement-past-present-future)
+
 ## Hoe kun je Progressive Enhancement toepassen
 
 ### Fase 1 - HTML
+Structural<br/>
 In deze fase wordt op HTML gericht. De inhoud van de pagina bestaat uit goed opgemaakte semantische HTML code. Je schrijft dus mooie, goede en semantische HTML. Als een pagina goed semantisch opgemaakt is met HTML zorgt dat voor een goede gestructureerde inhoud. 
 
 ### Fase 2 - CSS
+Presentational<br/>
 Met CSS wordt de pagina meer aantrekkelijker voor de gebruiker. Met CSS worden kleuren, afbeeldingen, posities, effecten, animaties en andere stijgingen gemaakt. In deze fase ga je beginnen met CSS aan te brengen voor je pagina. Hierdoor wordt de gebruikerservaring en de uiterlijk van de pagina verbeterd.
  
 ### Fase 3 - JavaScript
+Behavioral<br/>
 In deze fase wordt de eerste en de tweede fase verzameld. Hierdoor wordt de pagina meer interactief en meer gebruiksvriendelijker voor de gebruiker. Deze fase richt zich op de prestaties van het web ontwerp.
 <br/><br/>
 
@@ -69,3 +75,4 @@ Vervolgens heb ik met frontend JavaScript een filter popup gemaakt. Hierdoor is 
 * Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 * freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 * Smith, B. U. (z.d.). Progressive Enhancement Pistachio sponge cake [Illustratie]. Dribbble. https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake
+* Progressive Enhancement: Past, Present, and Future. (2014, 17 november). [Illustratie]. Treehouse. https://blog.teamtreehouse.com/progressive-enhancement-past-present-future
