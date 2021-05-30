@@ -1,11 +1,49 @@
-# Progressive Enhancement
+## Progressive Enhancement
 
-Progressive enhancement of ook wel het krachtige methodologie of het ontwerpfilosofie is een methode waarbij developers de beste websites mee willen bouwen. Dus bij Progressive enhancement focussen de developers zich op met het bouwen van websites met een basis versie. Bij een web pagina wordt eerst de nadruk op de content gelegd. Daarna op de style, interacties, enz.
+Progressive enhancement of ook wel het krachtige methodologie of het ontwerpfilosofie is een methode waarbij developers de beste websites mee willen bouwen. Dus bij Progressive enhancement focussen de developers zich op met het bouwen van websites met een basis versie. Bij een web pagina wordt eerst de nadruk op de content gelegd. Daarna op de style, interacties, enz. Door Progressive Enhancement te gebruiken kan je dus de beste websites mee bouwen. Je werkt stapsgewijs waardoor alles overzichtelijk blijft, dus eerst HTML dan CSS daarna JavaScript.
 
-Bij Progressive enhancement wordt bij een website eerst de basis versie gemaakt, dus eerst de focus op HTML. Daarna op CSS enz. De basisversie moet volledig ontwikkeld zijn om te kunnen werken op verouderde browsers, mensen met functiebeperkingen, verschillende schermresoluties etc. 
+Bij Progressive enhancement wordt bij een website eerst de basis versie gemaakt, dus eerst de focus op HTML. Daarna op CSS en JavaScript. De basisversie moet volledig ontwikkeld zijn om te kunnen werken op verouderde browsers, mensen met functiebeperkingen, verschillende schermresoluties etc. 
 
 De informatie en basis interacties horen dus bij alle browsers beschikbaar te zijn en de developers moeten semantisch coderen, dus de broncode moet beperkt worden gehouden. Verbetering en verrijking van de voorkant van de website en werking gebeurd met externe CSS en externe JavaScript bestanden. 
+
+Progressive enhancement heeft een aantal kern principes:
+
+* Basic content should be accessible to all web browsers
+* Basic functionality should be accessible to all web browsers
+* Sparse, semantic markup contains all content
+* Enhanced layout is provided by externally linked CSS
+* Enhanced behavior is provided by unobtrusive, externally linked JavaScript
+* End-user web browser preferences are respected
+(bron: https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
+
+
+## Hoe kun je Progressive Enhancement toepassen
+
+### Fase 1 - HTML
+In deze fase wordt op HTML gericht. De inhoud van de pagina bestaat uit goed opgemaakte semantische HTML code. Je schrijft dus mooie, goede en semantische HTML. Als een pagina goed semantisch opgemaakt is met HTML zorgt dat voor een goede gestructureerde inhoud. 
+
+### Fase 2 - CSS
+Met CSS wordt de pagina meer aantrekkelijker voor de gebruiker. Met CSS worden kleuren, afbeeldingen, posities, effecten, animaties en andere stijgingen gemaakt. Hierdoor wordt de gebruikerservaring en de uiterlijk van de pagina verbeterd.
+ 
+### Fase 3 - JavaScript
+In deze fase wordt de eerste en de tweede fase verzameld. Hierdoor wordt de pagina meer interactief en meer gebruiksvriendelijker voor de gebruiker. Deze fase richt zich op de prestaties van het web ontwerp.
+
+Afbeelding om de fases hierboven te verduidelijken.
+<img src="https://cdn.dribbble.com/users/96384/screenshots/3684996/progressive-enhancement.png" alt="Progressive enhancement" width="300px"/>
+(Bron: https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake)
+
+
+## Voorbeeld
+
+In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enhancement. Hieronder staat hoe ik dat gedaan heb.
+
+<div style="display:flex;">
+<img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="100px">
+<img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" width="100px">
+</div>
 
 ## Bronnen:
 * Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
 * Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+* freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+* Smith, B. U. (z.d.). Progressive Enhancement Pistachio sponge cake [Illustratie]. Dribbble. https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake
