@@ -6,7 +6,7 @@ Bij Progressive enhancement wordt bij een website eerst de basis versie gemaakt,
 
 De informatie en basis interacties horen dus bij alle browsers beschikbaar te zijn en de developers moeten semantisch coderen, dus de broncode moet beperkt worden gehouden. Verbetering en verrijking van de voorkant van de website en werking gebeurd met externe CSS en externe JavaScript bestanden. 
 
-Progressive enhancement heeft een aantal kern principes:
+Volgens een artikel op de website van freecodecamp heeft Progressive enhancement een aantal kern principes:
 
 * Basic content should be accessible to all web browsers
 * Basic functionality should be accessible to all web browsers
@@ -14,8 +14,6 @@ Progressive enhancement heeft een aantal kern principes:
 * Enhanced layout is provided by externally linked CSS
 * Enhanced behavior is provided by unobtrusive, externally linked JavaScript
 * End-user web browser preferences are respected<br/>
-
-(bron: https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
 
 
 <img src="https://blog.teamtreehouse.com/wp-content/uploads/2014/11/progressive-enhancement.png" alt="Progressive Enhancement" width="300px"/><br/>
