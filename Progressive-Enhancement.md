@@ -27,9 +27,10 @@ Met CSS wordt de pagina meer aantrekkelijker voor de gebruiker. Met CSS worden k
  
 ### Fase 3 - JavaScript
 In deze fase wordt de eerste en de tweede fase verzameld. Hierdoor wordt de pagina meer interactief en meer gebruiksvriendelijker voor de gebruiker. Deze fase richt zich op de prestaties van het web ontwerp.
+<br/>
 
-Afbeelding om de fases hierboven te verduidelijken.
-<img src="https://cdn.dribbble.com/users/96384/screenshots/3684996/progressive-enhancement.png" alt="Progressive enhancement" width="300px"/>
+Afbeelding om de fases hierboven te verduidelijken.<br/>
+<img src="https://cdn.dribbble.com/users/96384/screenshots/3684996/progressive-enhancement.png" alt="Progressive enhancement" width="300px"/><br/>
 (Bron: https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake)
 
 
@@ -38,8 +39,8 @@ Afbeelding om de fases hierboven te verduidelijken.
 In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enhancement. Hieronder staat hoe ik dat gedaan heb.
 
 <div style="display:flex;">
-<img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="100px">
-<img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" width="100px">
+<img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="300px">
+<img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="300px">
 </div>
 
 ## Bronnen:
