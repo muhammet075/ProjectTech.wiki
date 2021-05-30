@@ -47,7 +47,7 @@ Hierboven heb ik een card gemaakt voor de gebruikers die zich aanmelden op de ap
 
 <div float="left">
 <img src="https://i.ibb.co/DfrrkFg/card-methtml.png" alt="HTML met CSS" width="300px">
-<img src="https://i.ibb.co/YQrbf3w/css.png" alt="CSS code" height="300px">
+<img src="https://i.ibb.co/YQrbf3w/css.png" alt="CSS code" height="400px">
 </div>
 Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pagina te verbeteren en om het aantrekkelijker te maken.<br/><br/>
 
