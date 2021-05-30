@@ -36,8 +36,8 @@ In deze fase wordt de eerste en de tweede fase verzameld. Hierdoor wordt de pagi
 
 Afbeelding om de fases hierboven te verduidelijken.<br/>
 <img src="https://cdn.dribbble.com/users/96384/screenshots/3684996/progressive-enhancement.png" alt="Progressive enhancement" width="600px"/><br/>
+(Bron: https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake)<br/>
 Leuk voorbeeld, de meest linker taart bestaat alleen uit HTML, dus alleen de inhoud van de taart is gemaakt dus alleen de cake, geen slagroom. De middelste taart heeft een laag slagroom, de uiterlijk is versierd dus er is CSS toegevoegd. De meest rechter taart heeft brandende kaarsjes, dus er is een soort van interactie, de kaarsjes moeten uitgeblazen worden dus er is zegmaar JavaScript toegevoegd. Dit proces wordt dus ook gebruikt om de beste websites mee te bouwen en dat is dus Progressive Enhancement.
-(Bron: https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake)
 
 
 ## Voorbeeld
