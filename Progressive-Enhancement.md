@@ -24,7 +24,7 @@ Progressive enhancement heeft een aantal kern principes:
 In deze fase wordt op HTML gericht. De inhoud van de pagina bestaat uit goed opgemaakte semantische HTML code. Je schrijft dus mooie, goede en semantische HTML. Als een pagina goed semantisch opgemaakt is met HTML zorgt dat voor een goede gestructureerde inhoud. 
 
 ### Fase 2 - CSS
-Met CSS wordt de pagina meer aantrekkelijker voor de gebruiker. Met CSS worden kleuren, afbeeldingen, posities, effecten, animaties en andere stijgingen gemaakt. Hierdoor wordt de gebruikerservaring en de uiterlijk van de pagina verbeterd.
+Met CSS wordt de pagina meer aantrekkelijker voor de gebruiker. Met CSS worden kleuren, afbeeldingen, posities, effecten, animaties en andere stijgingen gemaakt. In deze fase ga je beginnen met CSS aan te brengen voor je pagina. Hierdoor wordt de gebruikerservaring en de uiterlijk van de pagina verbeterd.
  
 ### Fase 3 - JavaScript
 In deze fase wordt de eerste en de tweede fase verzameld. Hierdoor wordt de pagina meer interactief en meer gebruiksvriendelijker voor de gebruiker. Deze fase richt zich op de prestaties van het web ontwerp.
