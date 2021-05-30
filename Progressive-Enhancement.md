@@ -42,7 +42,22 @@ In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enh
 <img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="200px">
 <img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="200px">
 </div>
+Hierboven heb ik de gebruiker card gemaakt met HTML en EJS.<br/>
 
+
+<div float="left">
+<img src="https://i.ibb.co/DfrrkFg/card-methtml.png" alt="HTML met CSS" width="200px">
+<img src="https://i.ibb.co/YQrbf3w/css.png" alt="CSS code" height="200px">
+</div>
+Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pagina te verbeteren.
+
+
+<div float="left">
+<img src="https://i.ibb.co/KhhGQHD/verwijderen.png" alt="verwijderen" width="100px">
+<img src="https://i.ibb.co/C1TZ2CP/filter.png" alt="filteren" width="100px">
+<img src="https://i.ibb.co/DzjQpBC/js.png" alt="JS code" height="200px">
+</div>
+Vervolgens heb ik met frontend JavaScript 2 popups gemaakt
 
 ## Bronnen:
 * Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
