@@ -29,8 +29,8 @@ Met CSS wordt de pagina meer aantrekkelijker voor de gebruiker. Met CSS worden k
 In deze fase wordt de eerste en de tweede fase verzameld. Hierdoor wordt de pagina meer interactief en meer gebruiksvriendelijker voor de gebruiker. Deze fase richt zich op de prestaties van het web ontwerp.
 <br/>
 
-Afbeelding om de fases hierboven te verduidelijken.<br/>
 <img src="https://cdn.dribbble.com/users/96384/screenshots/3684996/progressive-enhancement.png" alt="Progressive enhancement" width="300px"/><br/>
+Afbeelding om de fases hierboven te verduidelijken.<br/>
 (Bron: https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake)
 
 
@@ -42,14 +42,14 @@ In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enh
 <img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="300px">
 <img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="300px">
 </div>
-Hierboven heb ik de gebruiker card gemaakt met HTML en EJS.<br/><br/>
+Hierboven heb ik een card gemaakt voor de gebruikers die zich aanmelden op de app. Dit is gemaakt met alleen HTML en EJS.<br/><br/>
 
 
 <div float="left">
 <img src="https://i.ibb.co/DfrrkFg/card-methtml.png" alt="HTML met CSS" width="300px">
 <img src="https://i.ibb.co/YQrbf3w/css.png" alt="CSS code" height="300px">
 </div>
-Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pagina te verbeteren.<br/><br/>
+Daarna heb ik CSS toegevoegd om de gebruikerservaring en de uiterlijk van de pagina te verbeteren en om het aantrekkelijker te maken.<br/><br/>
 
 
 <div float="left">
