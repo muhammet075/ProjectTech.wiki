@@ -18,7 +18,7 @@ Progressive enhancement heeft een aantal kern principes:
 (bron: https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
 
 
-<img src="https://blog.teamtreehouse.com/wp-content/uploads/2014/11/progressive-enhancement.png" alt="Progressive Enhancement"/><br/>
+<img src="https://blog.teamtreehouse.com/wp-content/uploads/2014/11/progressive-enhancement.png" alt="Progressive Enhancement"/ width="300px"><br/>
 (bron: https://blog.teamtreehouse.com/progressive-enhancement-past-present-future)
 
 ## Hoe kun je Progressive Enhancement toepassen
