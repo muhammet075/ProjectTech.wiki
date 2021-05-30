@@ -36,6 +36,7 @@ In deze fase wordt de eerste en de tweede fase verzameld. Hierdoor wordt de pagi
 
 <img src="https://cdn.dribbble.com/users/96384/screenshots/3684996/progressive-enhancement.png" alt="Progressive enhancement" width="600px"/><br/>
 Afbeelding om de fases hierboven te verduidelijken.<br/>
+De meest linker taart bestaat alleen uit HTML, dus alleen het inhoud van de taart dus alleen cake, geen slagroom. De middelste taart heeft een laag slagroom, de uiterlijk is versierd dus er is CSS toegevoegd. De meest rechter taart heeft brandende kaarsjes, dus er is een soort van interactie, de kaarsjes moeten uitgeblazen worden dus er is zeg maar JavaScript toegevoegd.
 (Bron: https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake)
 
 
