@@ -42,6 +42,11 @@ In mijn feature voor Project Tech heb ik ook gebruik gemaakt van Progressive Enh
 <img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="300px">
 <img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="300px">
 </div>
+|
+:-------------------------:|:-------------------------:
+<img src="https://i.ibb.co/CMZZGk1/card-zonderhtml.png" alt="HTML zonder CSS" width="300px">
+ | <img src="https://i.ibb.co/hyNV9wY/html.png" alt="HTML code" height="300px">
+
 
 ## Bronnen:
 * Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
